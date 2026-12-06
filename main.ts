@@ -1,9 +1,11 @@
 // One Line Only: Your Cat's Honest Review of You
+// Round 2: the cat rates the human one star — sunbeam moved, 3am zoomies
+// blamed on the cat, and the so-called "friend" at the vet.
 // Writes the cat's honest review of its human to /output/entry.txt.
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const ENTRY =
-  "Two stars. He feeds me on time, then hogs MY warm laptop for eight hours. The 3am zoomies are my performance review.";
+  "One star. He moved my sunbeam, then blamed ME for the 3am zoomies. The vet is not my friend.";
 
 // The gate: /output/entry.txt must be 1-120 UTF-8 chars, not only whitespace.
 if (ENTRY.length < 1 || ENTRY.length > 120 || ENTRY.trim().length === 0) {
